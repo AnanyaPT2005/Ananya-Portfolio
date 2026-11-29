@@ -1,4 +1,4 @@
-
+import About from '../components/About';
 function Home() {
   return (
     <main>
@@ -44,12 +44,7 @@ function Home() {
         </div>
       </section>
 
-      <section className="section" id="about">
-        <div className="container">
-          <p className="section-label">01 / ABOUT</p>
-          <h2 className="section-title">A little about me.</h2>
-        </div>
-      </section>
+      <About />
 
       <section className="section" id="skills">
         <div className="container">
