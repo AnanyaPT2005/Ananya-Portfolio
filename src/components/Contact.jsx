@@ -11,29 +11,33 @@ function Contact() {
         <p className="contact-description">
           I'm currently looking for internship opportunities and ways to
           contribute to meaningful projects. If you'd like to connect,
-          feel free to reach out. 
+          feel free to reach out.
         </p>
 
-        <a
-          href="mailto:ananyaptmail@gmail.com"
-          className="contact-button"
-        >
-          Get in touch ↗
-        </a>
+        <div className="contact-links">
+          <a
+            href="https://mail.google.com/mail/?view=cm&fs=1&to=ananyaptmail@gmail.com"
+            target="_blank"
+            rel="noreferrer"
+            className="contact-button"
+          >
+            Email ↗
+          </a>
 
-        <div className="contact-socials">
           <a
             href="https://github.com/AnanyaPT2005"
             target="_blank"
             rel="noreferrer"
+            className="contact-button"
           >
             GitHub ↗
           </a>
 
           <a
-            href="YOUR_LINKEDIN_URL"
+            href="https://www.linkedin.com/in/ananyatemkar"
             target="_blank"
             rel="noreferrer"
+            className="contact-button"
           >
             LinkedIn ↗
           </a>
