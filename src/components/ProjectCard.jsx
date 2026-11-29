@@ -2,6 +2,7 @@
 import { Link } from 'react-router-dom';
 import { ArrowUpRight } from 'lucide-react';
 import projects from '../data/projects';
+import { motion } from 'motion/react';
 
 function Projects() {
   return (
@@ -33,8 +34,19 @@ function Projects() {
         </div>
 
         <div className="projects-grid">
-          {projects.map((project) => (
-            <article className="project-card" key={project.id}>
+          {projects.map((project, index) => (
+            <motion.article
+              className="project-card"
+              key={project.id}
+              initial={{ opacity: 0, y: 35 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.2 }}
+              transition={{
+                duration: 0.6,
+                delay: index * 0.12,
+                ease: 'easeOut',
+              }}
+            >
 
               <div className="project-card-top">
                 <span className="project-number">
@@ -97,7 +109,7 @@ function Projects() {
                 </a>
               </div>
 
-            </article>
+            </motion.article>
           ))}
         </div>
 

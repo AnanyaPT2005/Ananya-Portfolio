@@ -1,70 +1,101 @@
+
 import About from '../components/About';
 import Skills from '../components/Skills';
 import Projects from '../components/ProjectCard';
 import Contact from '../components/Contact';
+import { motion } from 'motion/react';
+
+const heroContainer = {
+  hidden: { opacity: 0 },
+  visible: {
+    opacity: 1,
+    transition: {
+      staggerChildren: 0.18,
+    },
+  },
+};
+
+const heroItem = {
+  hidden: { opacity: 0, y: 20 },
+  visible: {
+    opacity: 1,
+    y: 0,
+    transition: {
+      duration: 0.65,
+      ease: 'easeOut',
+    },
+  },
+};
+
 function Home() {
   return (
     <main>
       <section className="hero section" id="home">
-        <div className="container hero-content">
-          <p className="hero-greeting">
+        <motion.div
+          className="container hero-content"
+          variants={heroContainer}
+          initial="hidden"
+          animate="visible"
+        >
+          <motion.p className="hero-greeting" variants={heroItem}>
             <span className="status-dot"></span>
             AVAILABLE FOR OPPORTUNITIES
-          </p>
+          </motion.p>
 
-          <h1>
+          <motion.h1 variants={heroItem}>
             Hi, I'm <span>Ananya.</span>
             <br />
             I build things for the web.
-          </h1>
+          </motion.h1>
 
-          <p className="hero-description">
+          <motion.p className="hero-description" variants={heroItem}>
             Computer Science Engineering student passionate about
             backend development, problem-solving, and building
             software that solves real-world problems.
-          </p>
+          </motion.p>
 
-          <div className="hero-actions">
+          <motion.div className="hero-actions" variants={heroItem}>
             <a href="#projects" className="primary-button">
               Explore my work ↗
             </a>
 
-            <a href="/resume.pdf" className="secondary-button"
-               target="_blank" rel="noreferrer">
+            <a
+              href="/resume.pdf"
+              className="secondary-button"
+              target="_blank"
+              rel="noreferrer"
+            >
               Resume ↓
             </a>
-          </div>
+          </motion.div>
 
-          <div className="hero-socials">
+          <motion.div className="hero-socials" variants={heroItem}>
             <a
-                href="https://github.com/AnanyaPT2005"
-                target="_blank"
-                rel="noreferrer"
+              href="https://github.com/AnanyaPT2005"
+              target="_blank"
+              rel="noreferrer"
             >
-                GitHub ↗
+              GitHub ↗
             </a>
 
             <a
-                href="https://www.linkedin.com/"
-                target="_blank"
-                rel="noreferrer"
+              href="https://www.linkedin.com/"
+              target="_blank"
+              rel="noreferrer"
             >
-                LinkedIn ↗
+              LinkedIn ↗
             </a>
 
-            <a href="mailto:YOUR_EMAIL">
-                Email ↗
+            <a href="mailto:ananyaptmail@gmail.com">
+              Email ↗
             </a>
-            </div>
-        </div>
+          </motion.div>
+        </motion.div>
       </section>
 
       <About />
-
       <Skills />
-
       <Projects />
-
       <Contact />
     </main>
   );

@@ -893,3 +893,35 @@ background: var(--tag-bg);
   color: var(--accent);
   transform: rotate(15deg);
 }
+
+/* PROJECT IMAGE HOVER */
+
+.project-images {
+  overflow: hidden;
+}
+
+.project-images img {
+  transition: transform 0.45s ease;
+}
+
+.project-card:hover .project-images img {
+  transform: scale(1.05);
+}
+
+/* PROJECT LINK HOVER */
+
+.project-details-button,
+.project-github-link {
+  display: inline-flex;
+  align-items: center;
+  transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.project-details-button:hover {
+  transform: translateX(5px);
+}
+
+.project-github-link:hover {
+  color: var(--accent);
+  transform: translateX(4px);
+}
