@@ -1,6 +1,7 @@
 import About from '../components/About';
 import Skills from '../components/Skills';
 import Projects from '../components/ProjectCard';
+import Contact from '../components/Contact';
 function Home() {
   return (
     <main>
@@ -64,12 +65,7 @@ function Home() {
 
       <Projects />
 
-      <section className="section" id="contact">
-        <div className="container">
-          <p className="section-label">04 / CONTACT</p>
-          <h2 className="section-title">Let's connect.</h2>
-        </div>
-      </section>
+      <Contact />
     </main>
   );
 }
