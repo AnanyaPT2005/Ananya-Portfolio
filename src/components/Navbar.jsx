@@ -1,0 +1,58 @@
+
+import { useState } from 'react';
+
+function Navbar() {
+  const [menuOpen, setMenuOpen] = useState(false);
+
+  const closeMenu = () => setMenuOpen(false);
+
+  const navItems = [
+    { label: 'Home', href: '#home' },
+    { label: 'About', href: '#about' },
+    { label: 'Skills', href: '#skills' },
+    { label: 'Projects', href: '#projects' },
+    { label: 'Contact', href: '#contact' },
+  ];
+
+  return (
+    <nav className="navbar">
+      <div className="container navbar-inner">
+        <a href="#home" className="navbar-logo" onClick={closeMenu}>
+          ananya<span>.dev</span>
+        </a>
+
+        <button
+  className="menu-toggle"
+  onClick={() => setMenuOpen(!menuOpen)}
+  aria-label="Toggle navigation"
+  aria-expanded={menuOpen}
+>
+  {menuOpen ? '✕' : '☰'}
+</button>
+
+        <ul className={`nav-links ${menuOpen ? 'open' : ''}`}>
+          {navItems.map((item) => (
+            <li key={item.label}>
+              <a href={item.href} onClick={closeMenu}>
+                {item.label}
+              </a>
+            </li>
+          ))}
+
+          <li>
+            <a
+              href="/resume.pdf"
+              className="nav-resume"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Resume ↗
+            </a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  );
+}
+
+export default Navbar;
