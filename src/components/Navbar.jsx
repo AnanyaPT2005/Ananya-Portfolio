@@ -1,18 +1,17 @@
-
 import { useState } from 'react';
 
-function Navbar() {
+function Navbar({ theme, toggleTheme }) {
   const [menuOpen, setMenuOpen] = useState(false);
 
   const closeMenu = () => setMenuOpen(false);
 
   const navItems = [
-  { label: 'Home', href: '/#home' },
-  { label: 'About', href: '/#about' },
-  { label: 'Skills', href: '/#skills' },
-  { label: 'Projects', href: '/#projects' },
-  { label: 'Contact', href: '/#contact' },
-];
+    { label: 'Home', href: '/#home' },
+    { label: 'About', href: '/#about' },
+    { label: 'Skills', href: '/#skills' },
+    { label: 'Projects', href: '/#projects' },
+    { label: 'Contact', href: '/#contact' },
+  ];
 
   return (
     <nav className="navbar">
@@ -20,15 +19,6 @@ function Navbar() {
         <a href="/#home" className="navbar-logo" onClick={closeMenu}>
           ananya<span>.dev</span>
         </a>
-
-        <button
-  className="menu-toggle"
-  onClick={() => setMenuOpen(!menuOpen)}
-  aria-label="Toggle navigation"
-  aria-expanded={menuOpen}
->
-  {menuOpen ? '✕' : '☰'}
-</button>
 
         <ul className={`nav-links ${menuOpen ? 'open' : ''}`}>
           {navItems.map((item) => (
@@ -49,7 +39,27 @@ function Navbar() {
               Resume ↗
             </a>
           </li>
+
+          <li>
+            <button
+              className="theme-toggle"
+              onClick={toggleTheme}
+              aria-label={`Switch to ${theme === 'dark' ? 'light' : 'dark'} theme`}
+              title={`Switch to ${theme === 'dark' ? 'light' : 'dark'} theme`}
+            >
+              {theme === 'dark' ? '☀' : '☾'}
+            </button>
+          </li>
         </ul>
+
+        <button
+          className="menu-toggle"
+          onClick={() => setMenuOpen(!menuOpen)}
+          aria-label="Toggle navigation"
+          aria-expanded={menuOpen}
+        >
+          {menuOpen ? '✕' : '☰'}
+        </button>
       </div>
     </nav>
   );

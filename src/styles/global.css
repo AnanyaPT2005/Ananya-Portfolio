@@ -3,8 +3,7 @@
 
 :root {
   font-family: 'Inter', sans-serif;
-  color: #e8eaea;
-  background: #0b0d0e;
+  color-scheme: dark;
 
   --bg-primary: #0b0d0e;
   --bg-secondary: #111516;
@@ -18,9 +17,36 @@
   --accent: #42cdb8;
   --accent-hover: #65dfcd;
 
+  --navbar-bg: rgba(11, 13, 14, 0.88);
+  --tag-bg: #202829;
+  --tag-text: #aebcba;
+  --image-bg: #0b0d0e;
+  --skill-hover: #192120;
+
   --font-mono: 'DM Mono', monospace;
 }
 
+[data-theme="light"] {
+  color-scheme: light;
+
+  --bg-primary: #f5f7f7;
+  --bg-secondary: #eaf0ef;
+  --bg-card: #ffffff;
+  --border: #d5dfdd;
+
+  --text-primary: #172322;
+  --text-secondary: #526260;
+  --text-muted: #788783;
+
+  --accent: #168f80;
+  --accent-hover: #107668;
+
+  --navbar-bg: rgba(245, 247, 247, 0.9);
+  --tag-bg: #e5efed;
+  --tag-text: #345c56;
+  --image-bg: #edf1f0;
+  --skill-hover: #e2eeeb;
+}
 * {
   margin: 0;
   padding: 0;
@@ -37,6 +63,7 @@ body {
   background: var(--bg-primary);
   color: var(--text-primary);
   line-height: 1.6;
+  transition: background-color 0.5s ease, color 0.25s ease;
 }
 
 body, button, input, textarea {

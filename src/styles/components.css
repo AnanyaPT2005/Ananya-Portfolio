@@ -7,7 +7,7 @@
   left: 0;
   width: 100%;
   z-index: 1000;
-  background: rgba(11, 13, 14, 0.88);
+  background: var(--navbar-bg);
   backdrop-filter: blur(16px);
   border-bottom: 1px solid var(--border);
 }
@@ -97,7 +97,7 @@
     left: 0;
     width: 100%;
     padding: 25px 5%;
-    background: #111516;
+    background: var(--bg-secondary);
     border-bottom: 1px solid var(--border);
     flex-direction: column;
     align-items: stretch;
@@ -357,7 +357,7 @@
 
 .skill-card:hover {
   border-color: var(--accent);
-  background: #192120;
+  background: var(--skill-hover);
   transform: translateY(-4px);
 }
 
@@ -465,7 +465,7 @@
   aspect-ratio: 16 / 10;
   overflow: hidden;
   border-radius: 5px;
-  background: #0b0d0e;
+background: var(--image-bg);
   border: 1px solid var(--border);
 }
 
@@ -508,7 +508,7 @@
 
 .project-tags span {
   background: #202829;
-  color: #aebcba;
+  color: var(--tag-text);
   padding: 4px 7px;
   border-radius: 4px;
   font-size: 0.65rem;
@@ -640,7 +640,7 @@
 
 .detail-tech-list span {
   padding: 7px 12px;
-  background: #202829;
+background: var(--tag-bg);
   border: 1px solid var(--border);
   border-radius: 5px;
   color: var(--accent);
@@ -870,4 +870,26 @@
   .contact-description {
     font-size: 0.9rem;
   }
+}
+
+/* THEME TOGGLE */
+
+.theme-toggle {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  color: var(--text-primary);
+  font-size: 1.15rem;
+  transition: all 0.2s ease;
+}
+
+.theme-toggle:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  transform: rotate(15deg);
 }
