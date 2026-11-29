@@ -1,16 +1,115 @@
 
+import { motion } from 'motion/react';
+
+// Shared section animation trigger
+const sectionVariants = {
+  hidden: {},
+  visible: {},
+};
+
+// Section heading entrance
+const headingContainerVariants = {
+  hidden: {},
+  visible: {
+    transition: {
+      staggerChildren: 0.15,
+    },
+  },
+};
+
+const headingVariants = {
+  hidden: {
+    opacity: 0,
+    y: 20,
+  },
+  visible: {
+    opacity: 1,
+    y: 0,
+    transition: {
+      duration: 0.65,
+      ease: 'easeOut',
+    },
+  },
+};
+
+// Introduction slides in from the left
+const introVariants = {
+  hidden: {
+    opacity: 0,
+    x: -35,
+  },
+  visible: {
+    opacity: 1,
+    x: 0,
+    transition: {
+      duration: 0.8,
+      ease: 'easeOut',
+    },
+  },
+};
+
+// Detail cards slide in from the right, sequentially
+const detailsVariants = {
+  hidden: {},
+  visible: {
+    transition: {
+      delayChildren: 0.2,
+      staggerChildren: 0.18,
+    },
+  },
+};
+
+const cardVariants = {
+  hidden: {
+    opacity: 0,
+    x: 35,
+  },
+  visible: {
+    opacity: 1,
+    x: 0,
+    transition: {
+      duration: 0.7,
+      ease: 'easeOut',
+    },
+  },
+};
+
 function About() {
   return (
     <section className="section about-section" id="about">
-      <div className="container">
-        <p className="section-label">01 / ABOUT ME</p>
+      <motion.div
+        className="container"
+        variants={sectionVariants}
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, amount: 0.2 }}
+      >
 
-        <h2 className="section-title">
-          A little about <span className="accent-text">me.</span>
-        </h2>
+        {/* SECTION HEADING */}
+        <motion.div variants={headingContainerVariants}>
+          <motion.p
+            className="section-label"
+            variants={headingVariants}
+          >
+            01 / ABOUT ME
+          </motion.p>
 
+          <motion.h2
+            className="section-title"
+            variants={headingVariants}
+          >
+            A little about <span className="accent-text">me.</span>
+          </motion.h2>
+        </motion.div>
+
+        {/* ABOUT CONTENT */}
         <div className="about-grid">
-          <div className="about-intro">
+
+          {/* INTRODUCTION */}
+          <motion.div
+            className="about-intro"
+            variants={introVariants}
+          >
             <h3>
               Turning ideas into
               <span className="accent-text"> working software.</span>
@@ -33,30 +132,44 @@ function About() {
               Outside programming, I enjoy reading, drawing
               and exploring new ideas.
             </p>
-          </div>
+          </motion.div>
 
-          <div className="about-details">
-            <div className="detail-card">
+          {/* DETAIL CARDS */}
+          <motion.div
+            className="about-details"
+            variants={detailsVariants}
+          >
+            <motion.div
+              className="detail-card"
+              variants={cardVariants}
+            >
               <span className="detail-label">EDUCATION</span>
               <h4>B.E. Computer Science</h4>
               <p>Sri Venkateshwara College of Engineering</p>
               <span className="detail-meta">2023 – 2027</span>
-            </div>
+            </motion.div>
 
-            <div className="detail-card">
+            <motion.div
+              className="detail-card"
+              variants={cardVariants}
+            >
               <span className="detail-label">CURRENT FOCUS</span>
               <h4>Backend Development</h4>
               <p>Java · Spring Boot · REST APIs · Databases</p>
-            </div>
+            </motion.div>
 
-            <div className="detail-card">
+            <motion.div
+              className="detail-card"
+              variants={cardVariants}
+            >
               <span className="detail-label">INTERESTS</span>
               <h4>Building & Learning</h4>
               <p>Software engineering · Problem solving · System design</p>
-            </div>
-          </div>
+            </motion.div>
+          </motion.div>
+
         </div>
-      </div>
+      </motion.div>
     </section>
   );
 }
