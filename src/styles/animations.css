@@ -160,3 +160,25 @@
   }
 }
 
+
+/* SKILLS BENTO HOVER EFFECTS */
+
+.skill-tile {
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    background-color 0.3s ease;
+}
+
+.skill-tile:hover {
+  transform: translateY(-5px);
+  border-color: var(--accent);
+}
+
+.skill-tile-accent {
+  transition: width 0.3s ease;
+}
+
+.skill-tile:hover .skill-tile-accent {
+  width: calc(100% - 48px);
+}
