@@ -1,40 +1,22 @@
 
 import { motion } from 'motion/react';
+
+// Dots positioned along a circular arc
 const arcDots = Array.from({ length: 45 }, (_, index) => {
-  const t = index / 44;
+  const angle = (-27.5 + (55 * index) / 44) * (Math.PI / 180);
+
+  const radius = 650;
+  const centerX = 300;
+  const centerY = 700;
 
   return {
-    cx: 5 + t * 590,
-    cy: 125 - 230 * t * (1 - t),
+    cx: centerX + radius * Math.sin(angle),
+    cy: centerY - radius * Math.cos(angle),
     r: index % 3 === 0 ? 4 : 3.2,
   };
 });
 
-const arcVariants = {
-  hidden: {},
-  visible: {
-    transition: {
-      staggerChildren: 0.035,
-    },
-  },
-};
-
-const dotVariants = {
-  hidden: {
-    opacity: 1,
-    x: -600,
-    y: 0,
-  },
-  visible: {
-    opacity: 1,
-    x: 0,
-    y: 0,
-    transition: {
-      duration: 1.1,
-      ease: [0.22, 1, 0.36, 1],
-    },
-  },
-};
+// Animation for individual contact content elements
 const contentVariants = {
   hidden: {
     opacity: 0,
@@ -50,6 +32,7 @@ const contentVariants = {
   },
 };
 
+// Stagger contact content elements
 const contentContainerVariants = {
   hidden: {},
   visible: {
@@ -60,43 +43,66 @@ const contentContainerVariants = {
   },
 };
 
+// Shared animation trigger
+const sectionVariants = {
+  hidden: {},
+  visible: {},
+};
+
+// Rotate the entire arc into position
+const arcRotationVariants = {
+  hidden: {
+    rotate: 90,
+  },
+  visible: {
+    rotate: 0,
+    transition: {
+      duration: 2,
+      ease: [0.45, 0, 0.2, 1],
+    },
+  },
+};
+
 function Contact() {
   return (
     <section className="section contact-section" id="contact">
-      <div className="container contact-container">
+
+      {/* SHARED ANIMATION TRIGGER */}
+      <motion.div
+        className="container contact-container"
+        variants={sectionVariants}
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, amount: 0.2 }}
+      >
 
         {/* ANIMATED CIRCLE ARC */}
-
         <motion.svg
           className="contact-arc"
           viewBox="0 0 600 150"
           xmlns="http://www.w3.org/2000/svg"
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, amount: 0.7 }}
-          variants={arcVariants}
+          variants={arcRotationVariants}
+          style={{
+            transformOrigin: '300px 700px',
+            transformBox: 'view-box',
+          }}
           aria-hidden="true"
         >
           {arcDots.map((dot, index) => (
-            <motion.circle
+            <circle
               key={index}
               cx={dot.cx}
               cy={dot.cy}
               r={dot.r}
               fill="var(--accent)"
-              variants={dotVariants}
             />
           ))}
         </motion.svg>
 
         {/* CONTACT CONTENT */}
-
         <motion.div
           className="contact-content"
           variants={contentContainerVariants}
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, amount: 0.3 }}
         >
           <motion.p
             className="section-label"
@@ -154,7 +160,7 @@ function Contact() {
           </motion.div>
         </motion.div>
 
-      </div>
+      </motion.div>
     </section>
   );
 }

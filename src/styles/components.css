@@ -812,7 +812,7 @@
   max-width: 600px;
   height: auto;
   margin: 0 auto 30px;
-  overflow: visible;
+  overflow: hidden;
 }
 
 .contact-content {
