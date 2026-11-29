@@ -222,6 +222,7 @@
 
 .hero-socials a {
   color: var(--text-muted);
+  font-size: 0.85rem;
   transition: color 0.2s ease;
 }
 
@@ -408,5 +409,389 @@
 @media (max-width: 380px) {
   .skills-grid {
     grid-template-columns: 1fr 1fr;
+  }
+}
+
+
+
+/* PROJECTS SECTION */
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 40px;
+}
+
+.project-card {
+  min-width: 0;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 17px;
+  display: flex;
+  flex-direction: column;
+  transition: border-color 0.25s ease,
+              transform 0.25s ease;
+}
+
+.project-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-3px);
+}
+
+.project-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 5px;
+}
+
+.project-number {
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+}
+
+.project-status {
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: 0.58rem;
+}
+
+.project-images {
+  margin-top: 17px;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border-radius: 5px;
+  background: #0b0d0e;
+  border: 1px solid var(--border);
+}
+
+.project-images img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+.project-card-content {
+  margin-top: 17px;
+}
+
+.project-card-content h3 {
+  font-size: 1rem;
+  line-height: 1.5;
+  margin-bottom: 6px;
+}
+
+.project-subtitle {
+  color: var(--accent);
+  font-size: 0.76rem;
+  margin-bottom: 10px;
+}
+
+.project-description {
+  color: var(--text-secondary);
+  font-size: 0.78rem;
+  line-height: 1.75;
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 16px;
+}
+
+.project-tags span {
+  background: #202829;
+  color: #aebcba;
+  padding: 4px 7px;
+  border-radius: 4px;
+  font-size: 0.65rem;
+}
+
+.project-card-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  border-top: 1px solid var(--border);
+  margin-top: auto;
+  padding-top: 16px;
+  padding-bottom: 3px;
+}
+
+.project-details-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--accent);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.project-github-link {
+  color: var(--text-muted);
+  font-size: 0.75rem;
+}
+
+/* TABLET */
+
+@media (max-width: 950px) {
+  .projects-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-card {
+    padding: 20px;
+  }
+}
+
+
+/* INDIVIDUAL PROJECT PAGE */
+
+.project-detail-page {
+  min-height: 100vh;
+  padding: 125px 0 70px;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  transition: color 0.2s ease;
+}
+
+.back-link:hover {
+  color: var(--accent);
+}
+
+.project-detail-header {
+  max-width: 850px;
+  padding: 65px 0 50px;
+  border-bottom: 1px solid var(--border);
+}
+
+.project-detail-header h1 {
+  font-size: clamp(2.2rem, 6vw, 4rem);
+  line-height: 1.15;
+  letter-spacing: -2px;
+  margin: 15px 0;
+}
+
+.project-detail-subtitle {
+  color: var(--accent);
+  font-size: 1rem;
+}
+
+.project-detail-overview {
+  max-width: 750px;
+  margin-top: 24px;
+  color: var(--text-secondary);
+  font-size: 1rem;
+  line-height: 1.9;
+}
+
+.project-detail-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 13px;
+  margin-top: 30px;
+}
+
+.detail-section {
+  padding: 55px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.detail-section h2 {
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  letter-spacing: -1px;
+  margin-bottom: 22px;
+}
+
+.detail-body {
+  max-width: 800px;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 2;
+}
+
+.detail-tech-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.detail-tech-list span {
+  padding: 7px 12px;
+  background: #202829;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 0.88rem;
+}
+.detail-feature-grid {
+  display: block;
+  padding-left: 22px;
+  list-style-type: disc;
+}
+
+.detail-feature {
+  display: list-item;
+  padding: 5px 0;
+  margin-bottom: 7px;
+  background: none;
+  border: none;
+  border-radius: 0;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+.detail-feature span {
+  display: none;
+}
+
+.detail-feature p {
+  color: var(--text-secondary);
+  font-size: 1.2rem;
+  line-height: 1.7;
+}
+.detail-benefits {
+  display: block;
+  padding-left: 22px;
+  list-style-type: disc;
+}
+
+.benefit-item {
+  display: list-item;
+  padding: 5px 0;
+  margin-bottom: 7px;
+  background: none;
+  border: none;
+  border-radius: 0;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+.benefit-item span {
+  display: none;
+}
+
+.benefit-item p {
+  color: var(--text-secondary);
+  font-size: 1.2rem;
+  line-height: 1.7;
+}
+
+.detail-gallery {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 5px 0 18px;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: thin;
+  scrollbar-color: var(--accent) var(--bg-secondary);
+}
+
+.detail-gallery figure {
+  flex: 0 0 80%;
+  min-width: 0;
+  scroll-snap-align: start;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.detail-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 550px;
+  object-fit: contain;
+  border-radius: 5px;
+}
+
+.detail-gallery figcaption {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  margin-top: 12px;
+}
+
+.detail-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding-top: 35px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* DETAIL PAGE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+  .project-detail-page {
+    padding-top: 105px;
+  }
+
+  .project-detail-header {
+    padding: 45px 0 35px;
+  }
+
+  .project-detail-header h1 {
+    letter-spacing: -1px;
+  }
+
+  .detail-feature-grid,
+  .detail-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .detail-section {
+    padding: 40px 0;
+  }
+
+  .detail-bottom {
+    align-items: flex-start;
+    flex-direction: column;
   }
 }

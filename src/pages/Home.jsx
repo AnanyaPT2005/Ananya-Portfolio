@@ -1,5 +1,6 @@
 import About from '../components/About';
 import Skills from '../components/Skills';
+import Projects from '../components/ProjectCard';
 function Home() {
   return (
     <main>
@@ -34,14 +35,26 @@ function Home() {
           </div>
 
           <div className="hero-socials">
-            <a href="https://github.com/YOUR_USERNAME"
-               target="_blank" rel="noreferrer">GitHub ↗</a>
+            <a
+                href="https://github.com/AnanyaPT2005"
+                target="_blank"
+                rel="noreferrer"
+            >
+                GitHub ↗
+            </a>
 
-            <a href="https://linkedin.com/in/YOUR_USERNAME"
-               target="_blank" rel="noreferrer">LinkedIn ↗</a>
+            <a
+                href="https://www.linkedin.com/"
+                target="_blank"
+                rel="noreferrer"
+            >
+                LinkedIn ↗
+            </a>
 
-            <a href="mailto:YOUR_EMAIL">Email ↗</a>
-          </div>
+            <a href="mailto:YOUR_EMAIL">
+                Email ↗
+            </a>
+            </div>
         </div>
       </section>
 
@@ -49,12 +62,7 @@ function Home() {
 
       <Skills />
 
-      <section className="section" id="projects">
-        <div className="container">
-          <p className="section-label">03 / PROJECTS</p>
-          <h2 className="section-title">Things I've built.</h2>
-        </div>
-      </section>
+      <Projects />
 
       <section className="section" id="contact">
         <div className="container">
