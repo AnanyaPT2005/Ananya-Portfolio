@@ -1,4 +1,5 @@
 import About from '../components/About';
+import Skills from '../components/Skills';
 function Home() {
   return (
     <main>
@@ -46,12 +47,7 @@ function Home() {
 
       <About />
 
-      <section className="section" id="skills">
-        <div className="container">
-          <p className="section-label">02 / SKILLS</p>
-          <h2 className="section-title">My technical toolkit.</h2>
-        </div>
-      </section>
+      <Skills />
 
       <section className="section" id="projects">
         <div className="container">
