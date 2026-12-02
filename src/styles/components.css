@@ -688,6 +688,7 @@
   padding-top: 35px;
 }
 
+
 /* ========================================
    CONTACT SECTION
 ======================================== */
@@ -699,6 +700,10 @@
 
 .contact-container {
   max-width: 700px;
+}
+
+.contact-content {
+  width: 100%;
 }
 
 .contact-section .section-label {
