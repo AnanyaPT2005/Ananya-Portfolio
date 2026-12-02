@@ -278,17 +278,19 @@
 
 .skill-large {
   grid-column: span 2;
-  grid-row: span 2;
-  min-height: 300px;
+  grid-row: span 1;
+  min-height: 200px;
 }
 
+
 .skill-medium {
-  grid-column: span 2;
+  grid-column: span 1;
   min-height: 145px;
 }
 
 .skill-small {
-  min-height: 145px;
+  min-height: 110px;
+  padding: 18px;
 }
 
 .skill-tile-top {
@@ -331,58 +333,59 @@
   line-height: 1.6;
 }
 
+
+/* SKILL LOGOS */
+
+.skill-title-row {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 6px;
+}
+
+.skill-logo {
+  width: 42px;
+  height: 42px;
+  padding: 8px;
+  object-fit: contain;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--skill-logo-bg);
+}
+
+.skill-logo-fallback {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--tag-bg);
+  color: var(--skill-color);
+  font-family: var(--font-mono);
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.skill-title-row h3 {
+  margin-bottom: 0;
+}
+
+.skill-type {
+  color: var(--skill-color);
+  font-weight: 600;
+}
+
 .skill-tile-accent {
   position: absolute;
   bottom: 0;
   left: 24px;
   width: 35px;
   height: 2px;
-  background: var(--accent);
+  background: var(--skill-color);
+  transition: width 0.3s ease;
 }
-
-@media (max-width: 768px) {
-  .skills-bento {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    grid-auto-rows: minmax(130px, auto);
-    gap: 12px;
-  }
-
-  .skill-large {
-    min-height: 260px;
-  }
-
-  .skill-medium {
-    min-height: 140px;
-  }
-
-  .skill-tile {
-    padding: 18px;
-  }
-}
-
-@media (max-width: 420px) {
-  .skills-bento {
-    gap: 10px;
-  }
-
-  .skill-tile {
-    padding: 15px;
-  }
-
-  .skill-large .skill-tile-bottom h3 {
-    font-size: 1.6rem;
-  }
-
-  .skill-tile-bottom h3 {
-    font-size: 1rem;
-  }
-
-  .skill-type {
-    font-size: 0.65rem;
-    padding: 4px 7px;
-  }
-}
-
 /* ========================================
    PROJECTS SECTION
 ======================================== */
