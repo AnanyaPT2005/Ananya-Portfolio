@@ -63,7 +63,7 @@ function Home() {
               href="/resume.pdf"
               className="secondary-button"
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
             >
               Resume ↓
             </a>
@@ -73,20 +73,24 @@ function Home() {
             <a
               href="https://github.com/AnanyaPT2005"
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
             >
               GitHub ↗
             </a>
 
             <a
-              href="https://www.linkedin.com/"
+              href="https://www.linkedin.com/in/ananyatemkar"
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
             >
               LinkedIn ↗
             </a>
 
-            <a href="mailto:ananyaptmail@gmail.com">
+            <a
+              href="https://mail.google.com/mail/?view=cm&fs=1&to=ananyaptmail@gmail.com"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               Email ↗
             </a>
           </motion.div>
