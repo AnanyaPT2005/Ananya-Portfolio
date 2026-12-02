@@ -117,13 +117,11 @@ function About() {
 
             <p>
               I'm Ananya, a Computer Science Engineering student
-              interested in backend development and building
-              practical software solutions.
+              interested in building practical software solutions.
             </p>
 
             <p>
-              I enjoy working with Java, Python, databases and
-              backend technologies. I like understanding how
+              I like understanding how
               systems work behind the scenes and turning
               complex problems into manageable solutions.
             </p>
@@ -145,7 +143,16 @@ function About() {
             >
               <span className="detail-label">EDUCATION</span>
               <h4>B.E. Computer Science</h4>
-              <p>Sri Venkateshwara College of Engineering</p>
+              {/* fix link color */}
+              <p style={{ color: 'var(--accent)' }}>
+                <a
+                  href="https://svcengg.edu.in/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Sri Venkateshwara College of Engineering Bengaluru ↗
+                </a>
+              </p>
               <span className="detail-meta">2023 – 2027</span>
             </motion.div>
 

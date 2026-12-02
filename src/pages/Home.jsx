@@ -45,12 +45,12 @@ function Home() {
           <motion.h1 variants={heroItem}>
             Hi, I'm <span>Ananya.</span>
             <br />
-            I build things for the web.
+            {/* I build things for the web. */}
           </motion.h1>
 
           <motion.p className="hero-description" variants={heroItem}>
             Computer Science Engineering student passionate about
-            backend development, problem-solving, and building
+            backend and fullstack development, problem-solving, and building
             software that solves real-world problems.
           </motion.p>
 
