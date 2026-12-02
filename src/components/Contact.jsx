@@ -15,9 +15,8 @@ function Contact() {
           </h2>
 
           <p className="contact-description">
-            I'm currently looking for internship opportunities and ways to
-            contribute to meaningful projects. If you'd like to connect,
-            feel free to reach out.
+            I'm currently looking for internships and ways to
+            contribute to meaningful projects. I would be glad to connect and discuss any opportunities.
           </p>
 
           <div className="contact-links">

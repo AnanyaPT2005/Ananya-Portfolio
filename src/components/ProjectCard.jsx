@@ -57,7 +57,7 @@ function Projects() {
                   {project.demo ? 'LIVE DEMO' : 'SOURCE CODE'}
                 </span>
               </div>
-
+              <h3>{project.title}</h3>
               <div className="project-images">
                 {project.cardImages.map((image) => (
                   <img
@@ -70,28 +70,8 @@ function Projects() {
               </div>
 
               <div className="project-card-content">
-                <h3>{project.title}</h3>
-
-                <p className="project-subtitle">
-                  {project.subtitle}
-                </p>
-
-                <p className="project-description">
-                  {project.description}
-                </p>
-              </div>
-
-              <div className="project-tags">
-                {project.technologies.slice(0, 3).map((tech) => (
-                  <span key={tech}>{tech}</span>
-                ))}
-
-                {project.technologies.length > 3 && (
-                  <span>+{project.technologies.length - 3}</span>
-                )}
-              </div>
-
-              <div className="project-card-actions">
+                
+                <div className="project-card-actions">
                 <Link
                   to={`/projects/${project.id}`}
                   className="project-details-button"
@@ -108,6 +88,28 @@ function Projects() {
                   GitHub ↗
                 </a>
               </div>
+              <br></br>
+
+                  {/* <p className="project-subtitle">
+                    {project.subtitle}
+                  </p> */}
+
+                <p className="project-description">
+                  {project.description}
+                </p>
+              </div>
+
+              <div className="project-tags">
+                {project.technologies.slice(0, 3).map((tech) => (
+                  <span key={tech}>{tech}</span>
+                ))}
+
+                {project.technologies.length > 3 && (
+                  <span>+{project.technologies.length - 3}</span>
+                )}
+              </div>
+
+              
 
             </motion.article>
           ))}

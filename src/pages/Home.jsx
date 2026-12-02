@@ -39,7 +39,7 @@ function Home() {
         >
           <motion.p className="hero-greeting" variants={heroItem}>
             <span className="status-dot"></span>
-            AVAILABLE FOR OPPORTUNITIES
+            OPEN FOR OPPORTUNITIES
           </motion.p>
 
           <motion.h1 variants={heroItem}>
