@@ -186,3 +186,45 @@
 .skill-tile:hover .skill-tile-accent {
   width: calc(100% - 48px);
 }
+
+
+/* HERO BACKGROUND ANIMATIONS */
+
+.hero-blob-one {
+  animation: float-blob-one 9s ease-in-out infinite alternate;
+}
+
+.hero-blob-two {
+  animation: float-blob-two 12s ease-in-out infinite alternate;
+}
+
+.hero-blob-three {
+  animation: float-blob-three 10s ease-in-out infinite alternate;
+}
+
+@keyframes float-blob-one {
+  from {
+    transform: translate(-30px, -20px) scale(0.85);
+  }
+  to {
+    transform: translate(100px, 80px) scale(1.25);
+  }
+}
+
+@keyframes float-blob-two {
+  from {
+    transform: translate(40px, -40px) scale(1);
+  }
+  to {
+    transform: translate(-100px, 90px) scale(1.3);
+  }
+}
+
+@keyframes float-blob-three {
+  from {
+    transform: translate(-50px, 50px) scale(0.8);
+  }
+  to {
+    transform: translate(80px, -80px) scale(1.25);
+  }
+}

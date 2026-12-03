@@ -24,14 +24,24 @@
   --skill-hover: #192120;
 
   --font-mono: 'DM Mono', monospace;
-  /* Skill category colours - dark theme */
---skill-programming: #42cdb8;
---skill-frontend: #ffdf64;
---skill-backend: #5695CC;
---skill-database: #9999c3;
---skill-platform: #dcb8cb;
 
---skill-logo-bg: #ffffff;
+  /* Skill category colours - dark theme */
+  --skill-programming: #42cdb8;
+  --skill-frontend: #ffdf64;
+  --skill-backend: #5695CC;
+  --skill-database: #9999c3;
+  --skill-platform: #dcb8cb;
+
+  --skill-logo-bg: #ffffff;
+
+  /* Hero glass - dark theme */
+  --hero-glass-bg: rgba(21, 26, 27, 0.58);
+  --hero-glass-border: rgba(255, 255, 255, 0.09);
+  --hero-glass-shadow: rgba(0, 0, 0, 0.18);
+
+  --hero-blob-one: rgba(66, 205, 184, 0.22);
+  --hero-blob-two: rgba(86, 149, 204, 0.18);
+  --hero-blob-three: rgba(153, 153, 195, 0.16);
 }
 
 [data-theme="light"] {
@@ -54,15 +64,26 @@
   --tag-text: #345c56;
   --image-bg: #edf1f0;
   --skill-hover: #e2eeeb;
-  /* Skill category colours - light theme */
---skill-programming: #147c70;
---skill-frontend: #d38600;
---skill-backend: #28618e;
---skill-database: #65658f;
---skill-platform: #98627f;
 
---skill-logo-bg: #ffffff;
+  /* Skill category colours - light theme */
+  --skill-programming: #147c70;
+  --skill-frontend: #d38600;
+  --skill-backend: #28618e;
+  --skill-database: #65658f;
+  --skill-platform: #98627f;
+
+  --skill-logo-bg: #ffffff;
+
+  /* Hero glass - light theme */
+  --hero-glass-bg: rgba(255, 255, 255, 0.62);
+  --hero-glass-border: rgba(23, 35, 34, 0.10);
+  --hero-glass-shadow: rgba(40, 65, 60, 0.08);
+
+  --hero-blob-one: rgba(22, 143, 128, 0.16);
+  --hero-blob-two: rgba(86, 149, 204, 0.15);
+  --hero-blob-three: rgba(153, 153, 195, 0.17);
 }
+
 * {
   margin: 0;
   padding: 0;

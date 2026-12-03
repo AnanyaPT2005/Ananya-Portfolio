@@ -31,8 +31,57 @@ function Home() {
   return (
     <main>
       <section className="hero section" id="home">
+
+        {/* ANIMATED BACKGROUND BLOBS */}
+        <div className="hero-blobs" aria-hidden="true">
+
+  <motion.span
+    className="hero-blob hero-blob-one"
+    animate={{
+      x: [0, 100, -30, 0],
+      y: [0, 60, 100, 0],
+      scale: [1, 1.25, 0.9, 1],
+    }}
+    transition={{
+      duration: 14,
+      repeat: Infinity,
+      ease: "easeInOut",
+    }}
+  />
+
+  <motion.span
+    className="hero-blob hero-blob-two"
+    animate={{
+      x: [0, -100, 40, 0],
+      y: [0, 80, -50, 0],
+      scale: [1, 0.85, 1.2, 1],
+    }}
+    transition={{
+      duration: 17,
+      repeat: Infinity,
+      ease: "easeInOut",
+    }}
+  />
+
+  <motion.span
+    className="hero-blob hero-blob-three"
+    animate={{
+      x: [0, 70, -60, 0],
+      y: [0, -80, 30, 0],
+      scale: [1, 1.2, 0.85, 1],
+    }}
+    transition={{
+      duration: 16,
+      repeat: Infinity,
+      ease: "easeInOut",
+    }}
+  />
+
+</div>
+
+        {/* GLASS HERO PANEL */}
         <motion.div
-          className="container hero-content"
+          className="container hero-content hero-glass"
           variants={heroContainer}
           initial="hidden"
           animate="visible"
@@ -43,9 +92,8 @@ function Home() {
           </motion.p>
 
           <motion.h1 variants={heroItem}>
-            Hi, I'm <span>Ananya.</span>
+            Hi, I'm <span>Ananya Temkar.</span>
             <br />
-            {/* I build things for the web. */}
           </motion.h1>
 
           <motion.p className="hero-description" variants={heroItem}>
