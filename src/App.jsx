@@ -1,11 +1,26 @@
 
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
+import { useState, useEffect } from 'react';
 
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
-import { useState, useEffect } from 'react';
 import Home from './pages/Home';
 import ProjectDetails from './pages/ProjectDetails';
+
+// Reset scroll position whenever the route changes
+function ScrollToTop() {
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    window.scrollTo({
+      top: 0,
+      left: 0,
+      behavior: 'instant',
+    });
+  }, [pathname]);
+
+  return null;
+}
 
 function NotFound() {
   return (
@@ -39,6 +54,8 @@ function App() {
 
   return (
     <BrowserRouter>
+      <ScrollToTop />
+
       <Navbar theme={theme} toggleTheme={toggleTheme} />
 
       <Routes>
