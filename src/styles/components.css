@@ -1024,3 +1024,75 @@
 .contact-content {
   width: 100%;
 }
+
+
+/* CONTACT GLASS ANIMATION */
+
+.contact-section {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.contact-container {
+  position: relative;
+  z-index: 2;
+}
+
+.contact-glass {
+  padding: clamp(35px, 6vw, 65px);
+  background: var(--hero-glass-bg);
+  border: 1px solid var(--hero-glass-border);
+  border-radius: 22px;
+  box-shadow: 0 20px 60px var(--hero-glass-shadow);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+}
+
+.contact-blobs {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.contact-blob {
+  position: absolute;
+  display: block;
+  border-radius: 50%;
+  filter: blur(65px);
+  will-change: transform;
+}
+
+.contact-blob-one {
+  width: 350px;
+  height: 350px;
+  top: 5%;
+  left: 10%;
+  background: var(--hero-blob-one);
+}
+
+.contact-blob-two {
+  width: 380px;
+  height: 380px;
+  bottom: 0;
+  right: 10%;
+  background: var(--hero-blob-two);
+}
+
+@media (max-width: 768px) {
+  .contact-glass {
+    padding: 35px 25px;
+  }
+
+  .contact-blob-one {
+    width: 230px;
+    height: 230px;
+  }
+
+  .contact-blob-two {
+    width: 250px;
+    height: 250px;
+  }
+}

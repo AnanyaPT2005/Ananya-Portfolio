@@ -17,7 +17,7 @@ function Navbar({ theme, toggleTheme }) {
     <nav className="navbar">
       <div className="container navbar-inner">
         <a href="/#home" className="navbar-logo" onClick={closeMenu}>
-          ananya<span>.dev</span>
+          ananya<span> portfolio</span>
         </a>
 
         <ul className={`nav-links ${menuOpen ? 'open' : ''}`}>

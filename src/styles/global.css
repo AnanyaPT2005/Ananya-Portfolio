@@ -79,9 +79,9 @@
   --hero-glass-border: rgba(23, 35, 34, 0.10);
   --hero-glass-shadow: rgba(40, 65, 60, 0.08);
 
-  --hero-blob-one: rgba(22, 143, 128, 0.16);
-  --hero-blob-two: rgba(86, 149, 204, 0.15);
-  --hero-blob-three: rgba(153, 153, 195, 0.17);
+  --hero-blob-one: rgba(53, 255, 231, 0.16);
+  --hero-blob-two: rgba(0, 136, 255, 0.15);
+  --hero-blob-three: rgba(112, 0, 248, 0.17);
 }
 
 * {
@@ -92,7 +92,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 90px;
+  scroll-padding-top: 50px;
 }
 
 body {

@@ -38,43 +38,43 @@ function Home() {
   <motion.span
     className="hero-blob hero-blob-one"
     animate={{
-      x: [0, 100, -30, 0],
-      y: [0, 60, 100, 0],
-      scale: [1, 1.25, 0.9, 1],
-    }}
-    transition={{
-      duration: 14,
-      repeat: Infinity,
-      ease: "easeInOut",
-    }}
+  x: [0, 150, -100, 0],
+  y: [0, 100, 150, 0],
+  scale: [1, 1.25, 0.9, 1],
+}}
+transition={{
+  duration: 6,
+  repeat: Infinity,
+  ease: 'easeInOut',
+}}
   />
 
   <motion.span
     className="hero-blob hero-blob-two"
     animate={{
-      x: [0, -100, 40, 0],
-      y: [0, 80, -50, 0],
-      scale: [1, 0.85, 1.2, 1],
-    }}
-    transition={{
-      duration: 17,
-      repeat: Infinity,
-      ease: "easeInOut",
-    }}
+  x: [0, -160, 100, 0],
+  y: [0, 120, -100, 0],
+  scale: [1, 0.85, 1.2, 1],
+}}
+transition={{
+  duration: 8,
+  repeat: Infinity,
+  ease: 'easeInOut',
+}}
   />
 
   <motion.span
     className="hero-blob hero-blob-three"
     animate={{
-      x: [0, 70, -60, 0],
-      y: [0, -80, 30, 0],
-      scale: [1, 1.2, 0.85, 1],
-    }}
-    transition={{
-      duration: 16,
-      repeat: Infinity,
-      ease: "easeInOut",
-    }}
+  x: [0, 120, -130, 0],
+  y: [0, -120, 100, 0],
+  scale: [1, 1.2, 0.85, 1],
+}}
+transition={{
+  duration: 10,
+  repeat: Infinity,
+  ease: 'easeInOut',
+}}
   />
 
 </div>
